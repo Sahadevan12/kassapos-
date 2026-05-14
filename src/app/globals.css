@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter);
+  
+  --color-primary-50: #eff6ff;
+  --color-primary-100: #dbeafe;
+  --color-primary-500: #3b82f6;
+  --color-primary-600: #2563eb;
+  --color-primary-700: #1d4ed8;
+  --color-primary-800: #1e40af;
+  --color-primary-900: #1e3a8a;
+  
+  --color-accent-orange: #f97316;
+  --color-accent-green: #10b981;
+}
+
+body {
+  @apply bg-slate-50 text-slate-800 antialiased selection:bg-primary-500 selection:text-white overflow-x-hidden;
+}
+
+.container {
+  @apply w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.glass-card {
+  @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-[0_8px_30px_rgb(0,0,0,0.04)];
+}
+
+.glass-nav {
+  @apply bg-white/80 backdrop-blur-lg border-b border-white/20;
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-primary-900 via-primary-600 to-primary-500;
+}
+
+.bg-hero-gradient {
+  background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+}
